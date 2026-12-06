@@ -1,0 +1,6 @@
+{
+  "name": "AGENT OFFICE 3D",
+  "description": "Escritório 3D estilizado onde agentes de IA trabalham como funcionários em tempo real, com sala de chat com o Supervisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
